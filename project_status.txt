@@ -1,0 +1,93 @@
+================================================================
+  Linguify AI — Project Status Tracker
+================================================================
+
+Last Updated: 2026-05-22
+
+
+──────────────────────────────────────────────────────────────
+  ✅  COMPLETED
+──────────────────────────────────────────────────────────────
+
+  • Translation History Log [NEW]
+    └── Collapsible glassmorphic panel showcasing chronological translation entries 
+        with one-click "Restore" states to re-populate the inputs and clear history.
+
+  • Browser-Native Text-to-Speech (Listen Button) [NEW]
+    └── Integration of high-performance Web Speech API inline with copy button 
+        supporting native play/stop controls across 90+ languages with zero lag.
+
+  • Text File Import (.txt) [NEW]
+    └── Direct file upload capability loading .txt content instantly into the interactive text area.
+
+  • Dynamic Auto-Detect Swap UX [NEW]
+    └── Elite UX flow that automatically swaps target language and detected source 
+        language when swapping languages under "Auto Detect".
+
+  • High-Contrast Disabled Text Color
+    └── Dynamic overrides forcing readable off-white (#f0ecf4) in dark and
+        deep plum (#221a2c) in light modes inside translated result cards.
+
+  • Solid High-End Brand Typography
+    └── Ditched the cheap colorful "AI gradient" title sweep for premium,
+        sleek solid typography matching structural text systems.
+
+  • Google Neural Expressive UI
+    └── Ultra-premium Obsidian base (#030205) with cosmos radial glows,
+        capsule inputs, and glassmorphic output cards.
+
+  • Modular Code Architecture
+    └── Clean, flat multi-file architecture with core logic collapsed into
+        root helper files (`theme.py` and `translator.py`) to reduce folder clutter.
+
+  • Formal Unit & Edge-Case Testing
+    └── Automated regression unit tests validating translator and auto-detect logic with 100% success.
+
+  • Interactive Floating Theme Toggle
+    └── Beautiful absolute floating switch that toggles themes dynamically.
+
+  • Text input with live character counter
+    └── Supports up to 5,000 characters with custom limit warnings
+
+  • 90+ language support
+    └── Powered by Google Translator via deep-translator
+
+  • Swap languages button
+    └── Expressive rotatable ⇄ button to flip languages
+
+  • Auto-detect source language
+    └── Shows detected language badge after translation
+
+  • Copy to clipboard
+    └── Premium gradient capsule copy button with inline feedback
+
+  • Graceful error handling
+    └── Inline messages for empty input, same-language, network errors
+
+  • GitHub push integration
+    └── Sidebar button triggers repository sync directly and cleanly
+
+
+──────────────────────────────────────────────────────────────
+  🟡  IN PROGRESS
+──────────────────────────────────────────────────────────────
+
+  • None (All current user requested layout changes are complete)
+
+
+──────────────────────────────────────────────────────────────
+  🔵  PLANNED
+──────────────────────────────────────────────────────────────
+
+  • PDF/DOCX Document Translation
+    └── Direct translation extraction for structured documents
+
+  • Batch translation
+    └── Translate multiple paragraphs or files at once
+
+  • Favorite language pairs
+    └── Pin frequently used source/target combos
+
+  • Export translations
+    └── Download results as .txt or .pdf
+
